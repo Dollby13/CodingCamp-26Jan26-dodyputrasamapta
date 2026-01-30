@@ -1,1 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sueños Illustration Studio</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <div class="page">
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="brand">
+          <img src="revou.png" alt="Sueños Illustration Studio Logo" class="logo" />
+        </div>
+
+        <nav class="nav">
+          <a class="nav-btn" href="#home">Home</a>
+          <a class="nav-btn" href="#profile">Our Profile</a>
+          <a class="nav-btn" href="#portfolio">Portfolio</a>
+          <a class="nav-btn" href="#message">Message Us</a>
+        </nav>
+      </header>
+
+      <main>
+        <!-- HOME -->
+        <section id="home" class="hero">
+          <h1 class="hero-title">
+            Hi <span id="welcomeName"></span>, Welcome To
+            <span class="studio-name">Sueños Illustration Studio</span>
+          </h1>
+          <p class="hero-subtitle">
+            Kursus seni digital modern — dari basic sampai karya final siap portfolio.
+          </p>
+
+          <!-- kotak besar seperti mockup -->
+          <div class="hero-space">
+            <div class="hero-content">
+              <div class="badge">Digital Art Course • Online / Offline</div>
+              <h3 class="hero-mini-title">Belajar dari nol sampai siap portfolio</h3>
+              <p class="hero-mini-desc">
+                Materi terstruktur + mentoring mingguan. Fokus pada skill ilustrasi modern:
+                sketch, lineart, coloring, lighting, hingga finishing.
+              </p>
+
+              <div class="hero-mini-grid">
+                <div class="mini-card">
+                  <div class="mini-title">Mentoring</div>
+                  <div class="mini-desc">Feedback per minggu + review karya</div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-title">Project</div>
+                  <div class="mini-desc">3 karya final untuk portfolio</div>
+                </div>
+                <div class="mini-card">
+                  <div class="mini-title">Tools</div>
+                  <div class="mini-desc">Workflow layer, brush, speed</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- label kecil (boleh tetap) -->
+            <span class="hero-dimension">1366×578</span>
+          </div>
+        </section>
+
+        <!-- OUR PROFILE -->
+        <section id="profile" class="section profile">
+          <h2 class="section-title">Our Profile</h2>
+
+          <div class="profile-banner">
+            <div class="profile-banner-overlay">
+              <div class="profile-banner-title">Sueños Illustration Studio</div>
+              <div class="profile-banner-sub">
+                Kursus seni digital untuk membangun skill ilustrasi modern dan portfolio.
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-grid">
+            <div class="profile-card">
+              <h3>About the Company</h3>
+              <p>
+                Sueños Illustration Studio adalah tempat belajar seni digital dengan pendekatan praktik.
+                Kamu akan dibimbing dari fundamental gambar sampai menyusun karya final yang layak ditampilkan.
+              </p>
+            </div>
+
+            <div class="profile-card">
+              <h3>Vision</h3>
+              <p>
+                Menjadi studio belajar seni digital yang membantu pemula berkembang menjadi ilustrator yang siap
+                masuk dunia kreatif.
+              </p>
+            </div>
+
+            <div class="profile-card">
+              <h3>Mission</h3>
+              <ul>
+                <li>Menyediakan kurikulum terstruktur dari basic hingga advanced.</li>
+                <li>Memberikan mentoring & feedback yang jelas dan actionable.</li>
+                <li>Membantu siswa membangun portfolio yang solid.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <!-- OUR HEADQUARTER -->
+        <section class="section section-hq">
+          <h2 class="section-title">Our Headquarter</h2>
+
+          <div class="hq-wrap">
+            <div class="hq-item">
+              <div class="hq-circle"></div>
+              <div class="hq-city">Jakarta</div>
+            </div>
+
+            <div class="hq-item">
+              <div class="hq-circle"></div>
+              <div class="hq-city">Bandung</div>
+            </div>
+
+            <div class="hq-item">
+              <div class="hq-circle"></div>
+              <div class="hq-city">Surabaya</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PORTFOLIO -->
+        <section id="portfolio" class="section portfolio">
+          <h2 class="section-title">Portfolio</h2>
+          <div class="portfolio-grid">
+            <div class="portfolio-card">
+              <div class="port-thumb">Artwork 1</div>
+              <div class="port-meta">
+                <div class="port-title">Character Illustration</div>
+                <div class="port-desc">Lineart + coloring + lighting</div>
+              </div>
+            </div>
+            <div class="portfolio-card">
+              <div class="port-thumb">Artwork 2</div>
+              <div class="port-meta">
+                <div class="port-title">Environment Study</div>
+                <div class="port-desc">Perspective + mood lighting</div>
+              </div>
+            </div>
+            <div class="portfolio-card">
+              <div class="port-thumb">Artwork 3</div>
+              <div class="port-meta">
+                <div class="port-title">Final Project</div>
+                <div class="port-desc">Finishing untuk portfolio</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MESSAGE US -->
+        <section id="message" class="section section-message">
+          <h2 class="section-title">Message Us</h2>
+
+          <div class="message-grid">
+            <!-- Form -->
+            <form id="messageForm" class="form">
+              <div class="form-row">
+                <label class="form-label" for="nameInput">Name</label>
+                <span class="form-colon">:</span>
+                <input id="nameInput" name="name" type="text" placeholder="Your name" class="form-input" />
+              </div>
+
+              <div class="form-row">
+                <label class="form-label" for="emailInput">Email</label>
+                <span class="form-colon">:</span>
+                <input id="emailInput" name="email" type="email" placeholder="name@email.com" class="form-input" />
+              </div>
+
+              <div class="form-row">
+                <label class="form-label" for="phoneInput">Phone</label>
+                <span class="form-colon">:</span>
+                <input id="phoneInput" name="phone" type="tel" placeholder="08xxxxxxxxxx" class="form-input" />
+              </div>
+
+              <div class="form-row form-row-top">
+                <label class="form-label" for="messageInput">Message</label>
+                <span class="form-colon">:</span>
+                <textarea
+                  id="messageInput"
+                  name="message"
+                  placeholder="Your inquiry..."
+                  class="form-textarea"
+                  rows="4"
+                ></textarea>
+              </div>
+
+              <button type="submit" class="submit-btn">Submit</button>
+            </form>
+
+            <!-- Result Box -->
+            <div class="result-box">
+              <div id="resultText" class="result-text"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Created By Sueños Illustration Studio</span>
+      </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
 
